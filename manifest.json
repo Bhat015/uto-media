@@ -615,6 +615,24 @@
       "public": true,
       "sha256": "03bffebbcb8629abd7a1ffaa5391ecf094d68ede8e715f82821508d3c1c2cccd",
       "stream": false
+    },
+    {
+      "id": "autorickshaw-short",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-33/autorickshaw-short.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "33069aa49b6884d6949606b6ba5aa60640d24a00cefa7a6abd127bcc2a240f02",
+      "stream": false
+    },
+    {
+      "id": "autorickshaw-short-ig",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-33/autorickshaw-short-ig.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "084ded78e912cae5c03dde49401cd2bd49c2f065b417c04ff65b84ba2a0738d5",
+      "stream": false
     }
   ]
 }
