@@ -633,6 +633,33 @@
       "public": true,
       "sha256": "084ded78e912cae5c03dde49401cd2bd49c2f065b417c04ff65b84ba2a0738d5",
       "stream": false
+    },
+    {
+      "id": "inverter",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-34/inverter.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "16fced4def6fcf864071d9b8ed06387708bb063f9a29783ffb38c4c5f717bd6e",
+      "stream": false
+    },
+    {
+      "id": "safety-pin-short",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-34/safety-pin-short.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "6b31ad751d10510fe7b551a95e4d93a6688fbbe812f570fa2d1388d7cd167100",
+      "stream": false
+    },
+    {
+      "id": "safety-pin-short-ig",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-34/safety-pin-short-ig.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "61573c7e3432ee9dc97cf63520fa303cefe925d631377bc2ab3b0aab61f9fd38",
+      "stream": false
     }
   ]
 }
