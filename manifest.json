@@ -795,6 +795,24 @@
       "public": true,
       "sha256": "945002b94c142d6133950f50873c8cd5e5f489c6e6c155b6ac678ae415562dad",
       "stream": false
+    },
+    {
+      "id": "coin-ridges-short",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-42/coin-ridges-short.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "28bfb72ca28b8688ece6bf4bcac69eb9206931c8ac4842b14650046c55c586a5",
+      "stream": false
+    },
+    {
+      "id": "coin-ridges-short-ig",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-42/coin-ridges-short-ig.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "6b88a7900bead0931dd03b6ede301929294c6d2adf1324f818070cb9738c8ed5",
+      "stream": false
     }
   ]
 }
