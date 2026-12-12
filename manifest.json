@@ -1155,6 +1155,24 @@
    "public": true,
    "sha256": "59d720b58177943d129611f6c69ccbb88320077737c6fa8f5fbfc94b040bf903",
    "stream": false
+  },
+  {
+   "id": "fuel-arrow-short",
+   "parts": [
+    "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-63/fuel-arrow-short.mp4.part0"
+   ],
+   "public": true,
+   "sha256": "46be148363c8416da164e9c83e43934a9ae00956aa44bf58db129a2a5494cdc4",
+   "stream": false
+  },
+  {
+   "id": "fuel-arrow-short-ig",
+   "parts": [
+    "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-63/fuel-arrow-short-ig.mp4.part0"
+   ],
+   "public": true,
+   "sha256": "46be148363c8416da164e9c83e43934a9ae00956aa44bf58db129a2a5494cdc4",
+   "stream": false
   }
  ]
 }
