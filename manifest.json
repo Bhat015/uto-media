@@ -1407,6 +1407,24 @@
       "public": true,
       "sha256": "ef3e2dfd119257222be3a6a30b5a030d9607ee51def4f1da3f2daa411b0a1a56",
       "stream": false
+    },
+    {
+      "id": "jack-rings",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-80/jack-rings.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "14b4874c1b097f7ee05f1ed0280adae7c747be56820c3c253a3c1d0b4cdfdda2",
+      "stream": false
+    },
+    {
+      "id": "jack-rings-ig",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-80/jack-rings-ig.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "14b4874c1b097f7ee05f1ed0280adae7c747be56820c3c253a3c1d0b4cdfdda2",
+      "stream": false
     }
   ]
 }
