@@ -1425,6 +1425,24 @@
       "public": true,
       "sha256": "14b4874c1b097f7ee05f1ed0280adae7c747be56820c3c253a3c1d0b4cdfdda2",
       "stream": false
+    },
+    {
+      "id": "cabin-lights-short",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-81/cabin-lights-short.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "3aff0c7c5d1a875e9f3c1baa25c70b91a147d29fb338a9e6d858c9b4fb427f1e",
+      "stream": false
+    },
+    {
+      "id": "cabin-lights-short-ig",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-81/cabin-lights-short-ig.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "3aff0c7c5d1a875e9f3c1baa25c70b91a147d29fb338a9e6d858c9b4fb427f1e",
+      "stream": false
     }
   ]
 }
