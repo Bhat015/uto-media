@@ -1659,6 +1659,24 @@
       "public": true,
       "sha256": "e638a92fceba1d434088756560c776673cb51ea0956b2088223967933758ae88",
       "stream": false
+    },
+    {
+      "id": "shirt-loop-short",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-112/shirt-loop-short.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "587180848a81b92436aff71dc856a0293f4de4ccdc2f03714d17506d91fe85f1",
+      "stream": false
+    },
+    {
+      "id": "shirt-loop-short-ig",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-112/shirt-loop-short-ig.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "587180848a81b92436aff71dc856a0293f4de4ccdc2f03714d17506d91fe85f1",
+      "stream": false
     }
   ]
 }
