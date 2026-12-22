@@ -1749,6 +1749,24 @@
       "public": true,
       "sha256": "686907a50b113c9c79ca6a2fb49588ade48fb69169f5a38abc72c1b6f30cdd1b",
       "stream": false
+    },
+    {
+      "id": "cap-ring-short",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-117/cap-ring-short.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "13399a998fd5bef61ce9340b14cc39e026ae68401def1d4764cc93a19cf3f43f",
+      "stream": false
+    },
+    {
+      "id": "cap-ring-short-ig",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-117/cap-ring-short-ig.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "cc8316c6c2e774743df6d93fc4becdc5b91d5723b90f49fdc6fa82cde1d3cb7b",
+      "stream": false
     }
   ]
 }
