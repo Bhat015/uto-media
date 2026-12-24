@@ -1929,6 +1929,24 @@
       "public": true,
       "sha256": "9a4483a01d739c8d763d7e65b6d5ba3f188a64df2d7464a4033291045c58db34",
       "stream": false
+    },
+    {
+      "id": "battery-fridge-short",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-128/battery-fridge-short.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "15aa52c4848c472762ec0bbe7fd3864d25b121692fc25feacf4eadffed147184",
+      "stream": false
+    },
+    {
+      "id": "battery-fridge-short-ig",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-128/battery-fridge-short-ig.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "15aa52c4848c472762ec0bbe7fd3864d25b121692fc25feacf4eadffed147184",
+      "stream": false
     }
   ]
 }
