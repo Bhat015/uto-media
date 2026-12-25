@@ -2001,6 +2001,24 @@
       "public": true,
       "sha256": "e81b00eec0560e7a920d9f2ed33e17f126938c653ed1d0f9160780e86dc1c01a",
       "stream": false
+    },
+    {
+      "id": "sticky-note-short",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-133/sticky-note-short.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "ea07a0681fbc65d5652d0130425cba7cabf5fbff4f415a9d289bf6158b3857a0",
+      "stream": false
+    },
+    {
+      "id": "sticky-note-short-ig",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-133/sticky-note-short-ig.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "ea07a0681fbc65d5652d0130425cba7cabf5fbff4f415a9d289bf6158b3857a0",
+      "stream": false
     }
   ]
 }
