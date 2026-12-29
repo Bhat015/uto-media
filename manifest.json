@@ -2235,6 +2235,15 @@
       "public": true,
       "sha256": "c55fe6d181d8c6a8d1f69783c43affc6c80c11ac4b89d6c2e514efed408db1ad",
       "stream": false
+    },
+    {
+      "id": "treadmill-short",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-155/treadmill-short.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "d0ef681b342b959d0dfc6a3133e5cbf2dc814fef02a6a71c04e722cc76331de2",
+      "stream": false
     }
   ]
 }
