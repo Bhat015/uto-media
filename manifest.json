@@ -2289,6 +2289,15 @@
       "public": true,
       "sha256": "47c722d74176fe23b658e7ca90e257e38f1b4a99755a9335480f6c00c6610fdf",
       "stream": false
+    },
+    {
+      "id": "pen-stuck-short",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-164/pen-stuck-short.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "65ca142b8a38d4e2e6cedd896e020c3a1f4a8b5fe60cf8c8b36a98bf380acba2",
+      "stream": false
     }
   ]
 }
