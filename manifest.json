@@ -2280,6 +2280,15 @@
       "public": true,
       "sha256": "348ce05431772e25853ddfc92d13a28b216080c4da02d424a608a50fd021f65d",
       "stream": false
+    },
+    {
+      "id": "bto-stool-short",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-161/bto-stool-short.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "cac390ea0b09f25eed089999148307e6ab7c4e2d07d424e10abb9fbaae29269f",
+      "stream": false
     }
   ]
 }
