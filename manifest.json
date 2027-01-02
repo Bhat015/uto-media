@@ -2325,6 +2325,15 @@
       "public": true,
       "sha256": "f76cca6eb0a96e5d5a308789a2e7558ee660155d5f59be3fe6efbe0e888499dd",
       "stream": false
+    },
+    {
+      "id": "square-coin-short",
+      "parts": [
+        "https://raw.githubusercontent.com/Bhat015/uto-media/outbox-169/square-coin-short.mp4.part0"
+      ],
+      "public": true,
+      "sha256": "bc236f4639a7c71986a78f06d5af61f12159943309abdb8fdacc8e3fa57552eb",
+      "stream": false
     }
   ]
 }
